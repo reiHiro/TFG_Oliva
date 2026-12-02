@@ -6,7 +6,7 @@ Una extensión de navegador da **apoyos de accesibilidad** a los estudiantes
 mientras resuelven una actividad sobre contenido web. Una aplicación web les
 muestra a los docentes **métricas del proceso** de esas actividades.
 
-VER DEMO FUNCIOANDO AQUI : https://drive.google.com/drive/folders/1XmZngwJdDl76fXI_Gja-wxcw9AV6a6H2
+VER DEMO FUNCIONANDO AQUI : https://drive.google.com/drive/folders/1XmZngwJdDl76fXI_Gja-wxcw9AV6a6H2
 ## Qué hace
 
 **Docente (aplicación web)**
